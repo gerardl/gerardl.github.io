@@ -1,93 +1,62 @@
-<!doctype html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <link rel="icon" href="/images/favicon.ico">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Gerard Lucas - Senior Software Developer</title>
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-gH2yIJqKdNHPEq0n4Mqa/HGKIhSkIHeL5AyhkYV8i59U5AR6csBvApHHNl/vI1Bx" crossorigin="anonymous">
-        <link rel="stylesheet" href="/site.css">
-    </head>
-    <body>
-        <!-- Navbar -->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-            <div class="container">
-                <a class="navbar-brand" href="/index.html">
-                    Gerard Lucas
-                </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="/index.html">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="/pages/gallo.html">EJ Gallo</a>
-                        </li> 
-                        <li class="nav-item">
-                            <a class="nav-link" href="/pages/paragon.html">Paragon Industries</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="/pages/meridian.html">Meridian Medical</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="/pages/ecmo.html">Innovative ECMO</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
+<!DOCTYPE html>
+<html lang="en" class="wa-theme-default">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gerard Lucas</title>
+<meta name="claude:search" content="A plain one-page personal site mockup for a software engineering manager, built with the Web Awesome component library. It shows a name, title, a few short paragraphs and buttons linking to LinkedIn, GitHub and his company, like a simple personal homepage.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@awesome.me/webawesome@3.16.0/dist-cdn/styles/webawesome.css">
+<script type="module" src="https://cdn.jsdelivr.net/npm/@awesome.me/webawesome@3.16.0/dist-cdn/webawesome.loader.js"></script>
+<script>
+{
+  const root = document.documentElement;
+  const mq = matchMedia('(prefers-color-scheme: dark)');
+  const apply = () => {
+    const t = root.dataset.theme;
+    root.classList.toggle('wa-dark', t ? t === 'dark' : mq.matches);
+  };
+  apply();
+  mq.addEventListener('change', apply);
+  new MutationObserver(apply).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+}
+</script>
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(to bottom,var(--wa-color-brand-fill-quiet),var(--wa-color-surface-default) 420px) var(--wa-color-surface-default);border-top:4px solid var(--wa-color-brand-fill-loud);min-height:100vh;color:var(--wa-color-text-normal);overflow-x:clip}
+main{max-width:640px;margin:0 auto;padding:clamp(56px,14vh,128px) 20px 40px;display:grid;gap:32px}
+header{display:grid;gap:8px}
+h1{font-size:clamp(34px,5.5vw,44px);line-height:1.1;letter-spacing:-.015em;margin:0;font-weight:var(--wa-font-weight-semibold)}
+.role{margin:0;color:var(--wa-color-text-quiet);font-size:var(--wa-font-size-m)}
+h1{color:var(--wa-color-brand-on-normal, inherit)}
+.about{display:grid;gap:14px;font-size:var(--wa-font-size-m);line-height:1.65}
+.about p{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+footer{color:var(--wa-color-text-quiet);font-size:var(--wa-font-size-s)}
+wa-button:not(:defined){visibility:hidden}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Gerard Lucas</h1>
+    <p class="role">Senior Engineering Manager at Conperio Technology Solutions in St. Louis</p>
+  </header>
 
-        <!-- Main Content -->
-        <div class="container my-4">
-            <div class="row justify-content-lg-center">
-                <div class="col-lg-8 my-4">
-                    <img src="/images/self.jfif" class="img-thumbnail" alt="Gerard">
-                </div>
-                <div class="col-lg-8 project-title">
-                    About Me
-                </div>
-                <div class="col-lg-8 px-0 my-4">
-                    <p>
-                        My name is Gerard Lucas and I'm a senior software developer based in St. Louis, MO.
-                        I lead development of software solutions across many industries including manufacturing,
-                        food & beverage, and pharmaceutical. I work daily as a full-stack developer across multiple technologies
-                        while also gathering requirements, creating technical specifications, and designing complex large-scale projects.
-                    </p>
-                    <p>
-                        Over the last 11 years I've worked in a variety of programming languages and frameworks including
-                        <span class="italic">C#, Java, JavaScript, React, React-Native, Vue, Swift, C++, SQL, EF/EF Core</span>, and many more.
-                        I also have experience designing for and integrating with a variety of HMIs, PLCs, and micro-controllers and
-                        have developed complex batch recipe management systems that work with Rockwell Factory Talk Batch.
-                    </p>
-                    <p>
-                        Follow the links above to see a selection of the projects I've worked on. For additional details
-                        and contact information please visit my LinkedIn or my personal website linked below.
-                    </p>
-                    <div class="my-5">
-                        <a href="https://www.linkedin.com/in/gerard-lucas-981267a0/" class="btn btn-primary" target="_blank">LinkedIn</a>
-                    </div>
-                </div>
-            </div>
-            
-        </div>
+  <div class="about">
+    <p>I've been writing software professionally since 2010. Today I lead Conperio's engineering team, building software for manufacturers, food and beverage producers and pharmaceutical companies.</p>
+    <p>I still work hands-on as a full-stack developer, and a lot of my time goes into gathering requirements, writing technical specifications and designing large projects from start to finish.</p>
+    <p>My background includes embedded software, PLCs and HMIs, system integrations, desktop applications, web apps, databases and a wide range of Rockwell Automation products.</p>
+    <p>While I've led development, Conperio has been named a Rockwell Automation Gold Partner and won Partner of the Year and Innovator of the Year.</p>
+  </div>
 
-        <!-- Footer -->
-        <div class="container">
-            <footer class="d-flex flex-wrap justify-content-between align-items-center py-2 my-2 border-top">
-              <div class="col-md-4 d-flex align-items-center">
-                <span class="mb-3 mb-md-0 text-muted">&copy; 2022 Gerard Lucas</span>
-              </div>
-          
-              <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
-                <li class="ms-3"><a class="text-muted" href="https://github.com/gerardl/gerardl.github.io" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a></li>
-              </ul>
-            </footer>
-        </div>
+  <nav class="links" aria-label="Links">
+    <wa-button appearance="outlined" href="https://www.linkedin.com/in/gerard-lucas/" target="_blank">LinkedIn</wa-button>
+    <wa-button appearance="outlined" href="https://github.com/gerardl" target="_blank">GitHub</wa-button>
+    <wa-button appearance="outlined" href="https://www.conperio.com/" target="_blank">Conperio</wa-button>
+  </nav>
 
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa" crossorigin="anonymous"></script>
-        <script src="/site.js"></script>
-    </body>
+  <wa-divider></wa-divider>
+  <footer>© 2026 Gerard Lucas</footer>
+</main>
+</body>
 </html>
