@@ -2,4 +2,4 @@
 
 Personal site for Gerard Lucas, served by GitHub Pages at https://gerardl.github.io.
 
-Plain HTML, CSS and JavaScript with no build step: `index.html`, `styles.css` and `app.js`. Preview locally with any static server, for example `python3 -m http.server`.
+A single static `index.html` using [Web Awesome](https://webawesome.com) components from the jsDelivr CDN. There is no build step.
